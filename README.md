@@ -1,9 +1,4 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="logo-escuro.svg">
-  <img src="logo-claro.svg" width="72" alt="Logo de Thiago Fernandes">
-</picture>
-
-# Thiago Fernandes
+<img src="banner.svg" width="100%" alt="Thiago Fernandes, Desenvolvedor Full Stack">
 
 **Desenvolvedor Full Stack, com foco em back-end e dados.** Fundador da 2F Labs.
 
