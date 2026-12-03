@@ -27,4 +27,4 @@ O código desses projetos é privado.
 
 ## Contato
 
-[LinkedIn](https://www.linkedin.com/in/thiago-barbosa-745a7a428)
+[Portfólio](https://thiago2f.vercel.app) · [LinkedIn](https://www.linkedin.com/in/thiago-barbosa-745a7a428)
